@@ -1,26 +1,23 @@
 {
 	"schemaVersion": 1,
-	"id": "attachmentkickfix",
-	"version": "2.6.1",
+	"id": "attachment-kick-fix",
+	"version": "3.0",
 	"name": "Attachment Kick Fix",
 	"description": "Prevents the player getting kicked by the server sending the client an attachment data packet for an entity which the client hasn't registered yet.",
-	"authors": [
-		"KingBlueBrine"
-	],
-	"icon": "assets/attachmentkickfix/icon.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"com.example.attachmentkickfix.AttachmentKickFix"
-		]
+	"authors": [ "KingBlueBrine" ],
+	"icon": "assets/attachment-kick-fix/icon.png",
+	"contact": {
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/attachment-kick-fix-fabric",
+		"sources": "https://github.com/KingBlueBrine/AttachmentKickFix-Fabric",
+		"issues": "https://github.com/KingBlueBrine/AttachmentKickFix-Fabric/issues"
 	},
-	"mixins": [
-		"attachmentkickfix.mixins.json"
-	],
+	"environment": "client",
+	"mixins": [ "attachment-kick-fix.mixins.json" ],
 	"depends": {
-		"fabricloader": ">=0.16.6",
-		"minecraft": "~1.21.1",
+		"minecraft": [
+			"1.21.1",
+			"1.21.8"
+		],
 		"fabric-api": "*"
-	},
-	"suggests": {}
+	}
 }

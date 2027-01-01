@@ -1,6 +1,6 @@
 {
     "required": true,
-    "package": "com.example.attachmentkickfix.mixin",
+    "package": "com.kbb.attachmentkickfix",
     "compatibilityLevel": "JAVA_21",
     "mixins": [
         "AttachmentChangeMixin"
